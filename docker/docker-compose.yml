@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  aqc:
+    container_name: aqc
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    ports:
+      - "1111:1111"
+    volumes:
+      - ../:/app
+    environment:
+      - PYTHONUNBUFFERED=1
